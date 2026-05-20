@@ -1,0 +1,1 @@
+# KiCad-OpAmp-SPICE-Simulation
