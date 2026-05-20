@@ -16,16 +16,15 @@ A comprehensive circuit simulation project utilizing KiCad's integrated ngspice 
 ## Visual Documentation
 
 ### Simulation Schematic Setup
-![Schematic Setup](Screenshot_2026-01-29_230715.png)
+![Schematic Setup](Screenshot%202026-01-29%20230715.png)
 
 ### Simulation Configuration Parameters
-![Simulation Settings](Screenshot_2026-01-29_230753.png)
+![Simulation Settings](Screenshot%202026-01-29%20230753.png)
 
 ### Simulation Analysis & Results
-*(Showing the waveform plots and data points from the analysis)*
-![Simulation Plot 1](Screenshot_2026-01-29_230211.png)
-![Simulation Plot 2](Screenshot_2026-01-29_224828.png)
-![Simulation Plot 3](Screenshot_2026-01-29_224749.png)
+![Simulation Plot 1](Screenshot%202026-01-29%20230211.png)
+![Simulation Plot 2](Screenshot%202026-01-29%20224828.png)
+![Simulation Plot 3](Screenshot%202026-01-29%20224749.png)
 
 ## Repository Contents
 * **`/`** - Contains the native `.kicad_sch` schematic file configured for immediate local simulation.
